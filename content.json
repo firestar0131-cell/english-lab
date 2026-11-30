@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "generated",
+      "url": "local:english-lab",
+      "license": "project-use; AI-generated",
+      "attribution": "English Lab AI-generated starter exercises",
+      "reuse": "local"
+    },
+    {
+      "id": "tatoeba",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC-BY-2.0-FR",
+      "attribution": "Tatoeba contributors; individual attribution required",
+      "reuse": "pending-download"
+    },
+    {
+      "id": "ets",
+      "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html?version=after-jan-2026",
+      "license": "copyright; permission not verified",
+      "attribution": "ETS",
+      "reuse": "link-only"
+    },
+    {
+      "id": "ielts",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions",
+      "license": "copyright; permission not verified",
+      "attribution": "IELTS",
+      "reuse": "link-only"
+    }
+  ],
+  "materials": [
+    {
+      "id": "seed-0",
+      "source_id": "generated",
+      "module": "daily",
+      "kind": "conversation",
+      "prompt": "Your labmate asks how your weekend went. Reply and ask a follow-up question.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-1",
+      "source_id": "generated",
+      "module": "academic",
+      "kind": "reading",
+      "prompt": "A study found an association between two variables. Explain why this does not establish causation.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-2",
+      "source_id": "generated",
+      "module": "seminar",
+      "kind": "speaking",
+      "prompt": "Explain your research question to a researcher outside your field in 60 seconds.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-3",
+      "source_id": "generated",
+      "module": "interview",
+      "kind": "speaking",
+      "prompt": "Why do you want to join this doctoral programme? Include a concrete research interest.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-4",
+      "source_id": "generated",
+      "module": "life_abroad",
+      "kind": "conversation",
+      "prompt": "Ask your landlord to arrange a repair and suggest two available times.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-5",
+      "source_id": "generated",
+      "module": "speaking",
+      "kind": "speaking",
+      "prompt": "Describe a failed experiment, what you learned, and your next step.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-6",
+      "source_id": "generated",
+      "module": "ielts_academic",
+      "kind": "writing_task_2",
+      "prompt": "Some universities require all students to study a subject outside their main field. Discuss advantages and disadvantages.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-7",
+      "source_id": "generated",
+      "module": "ielts_academic",
+      "kind": "speaking_part_2",
+      "prompt": "Describe a skill you learned from another person. Explain who taught you and why it was useful.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-8",
+      "source_id": "generated",
+      "module": "toefl_2026",
+      "kind": "write_email",
+      "prompt": "Write an email to a professor asking to reschedule a meeting. Give a reason and offer alternatives.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-9",
+      "source_id": "generated",
+      "module": "toefl_2026",
+      "kind": "take_interview",
+      "prompt": "How do you manage competing deadlines in a research project?",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-10",
+      "source_id": "generated",
+      "module": "toefl_2026",
+      "kind": "academic_discussion",
+      "prompt": "Should universities prioritise basic research or research with immediate practical benefits? Support your position.",
+      "answer": null,
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-11",
+      "source_id": "generated",
+      "module": "grammar",
+      "kind": "correction",
+      "prompt": "Correct: My research focus on cell signaling.",
+      "answer": "My research focuses on cell signaling.",
+      "difficulty": null,
+      "origin": "ai-generated"
+    },
+    {
+      "id": "seed-12",
+      "source_id": "generated",
+      "module": "vocabulary",
+      "kind": "phrase",
+      "prompt": "Complete: My research focuses ___ cell signaling.",
+      "answer": "on",
+      "difficulty": null,
+      "origin": "ai-generated"
+    }
+  ]
+}

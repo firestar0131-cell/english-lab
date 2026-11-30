@@ -9,4 +9,3 @@ Deploy on Vercel using Framework Preset **Other**, no build command, output dire
 Records use localStorage on the current origin. Clearing site data removes them. Export a backup before changing devices or deployment domains. Import replaces current records after confirmation. There is no cloud sync, account login or AI grading. Microphone capture is optional and browser-dependent; recordings are temporary and must be downloaded before closing the practice dialog. Speaking audio is not automatically uploaded or transcribed. Browser text-to-speech may use device or browser-provider services.
 
 Sources and licensing are listed in content.json and the app's Resource Desk. Copyrighted test downloads are not redistributed. Open corpora not successfully downloaded are not represented as built-in material.
-
